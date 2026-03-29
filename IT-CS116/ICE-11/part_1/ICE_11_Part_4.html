@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="author" content="Ruben Meester">
+<title>ICE_11_Part_4</title>
+<script src="ICE_11_JS.js"></script>
+</head>
+
+<body>
+
+
+    <h2>Currency Converter</h2>
+
+    <label>What would you like to convert <strong>from</strong>?</label><br>
+    
+    <input type="radio" id="fromUSD" name="fromCurrency" value="usd"> US Dollars<br>
+    <input type="radio" id="fromRubles" name="fromCurrency" value="rubles"> Russian Rubles<br>
+    <input type="radio" id="fromEuro" name="fromCurrency" value="euro"> Euros<br>
+    <input type="radio" id="fromYen" name="fromCurrency" value="yen"> Japanese Yen<br>
+    
+    <div style="display: flex; align-items: center; gap: 10px;">
+        <p>Type starting ammount here:</p>
+        <input  type="text" id="amount"><br>
+    </div>
+    
+    <label>What would you like to convert <strong>to</strong>?</label><br>
+    
+    <input type="radio" id="toUSD" name="toCurrency" value="usd"> US Dollars<br>
+    <input type="radio" id="toRubles" name="toCurrency" value="rubles"> Russian Rubles<br>
+    <input type="radio" id="toEuro" name="toCurrency" value="euro"> Euros<br>
+    <input type="radio" id="toYen" name="toCurrency" value="yen"> Japanese Yen<br>
+    
+    <button type="button" onclick="twoWayConvertCurrency()">Convert</button>
+    
+    <p id="result"></p>
+
+</body>
+</html>
+

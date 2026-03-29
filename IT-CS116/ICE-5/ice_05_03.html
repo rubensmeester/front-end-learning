@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="author" content="Ruben Meester">
+<title>ICE 05 03</title>
+<script src="http://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js">
+</script>
+
+<script>
+	$(document).ready(function() {
+       //A single line of code goes here
+	   $("td:odd").addClass("highlight")
+	   $("td:even").addClass("highlightTwo")
+	  
+		$("a").click(function(){ // this line sets up a click event listener on all <a> elements
+			$('td:odd').slideToggle();
+    });
+});
+</script>
+
+<style>
+	.highlight { background-color: #ffcc66;}
+	td { border: 1px solid #336699; padding: 8px; font-family: arial; color: #660099}
+	
+	.highlightTwo { background-color: #32CBFF;}
+	td { border: 1px solid #336699; padding: 8px; font-family: arial; color: #660099}
+</style>
+
+</head>
+
+<body>
+
+<h2>ICE 05 01</h2>
+<!-- do not add IDs or classes to the elements -->
+<table>
+	<tr><td>Row 01 - Index 0</td></tr>
+	<tr><td>Row 02 - Index 1</td></tr>
+	<tr><td>Row 03 - Index 2</td></tr>
+	<tr><td>Row 04 - Index 3</td></tr>
+	<tr><td>Row 05 - Index 4</td></tr>
+	<tr><td>Row 06 - Index 5</td></tr>
+	<tr><td>Row 07 - Index 6</td></tr>
+	<tr><td>Row 08 - Index 7</td></tr>
+	<tr><td>Row 09 - Index 8</td></tr>
+	<tr><td>Row 10 - Index 9</td></tr>
+</table>
+<a href="#">Toggle</a>
+</body>
+</html>
+

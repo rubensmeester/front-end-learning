@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="author" content="Rex Winkus">
+<title>Function 10</title>
+<script>
+function reallyGroovy(groovyCar, groovyHouse) {
+		document.write("My groovy ride is a " + groovyCar + ".<br>");
+		document.write("My groovy abode is an " + groovyHouse + ".");
+}
+</script>
+</head>
+
+<body>
+
+<h1>Function 10: Pass By getElementById</h1>
+
+<form method="GET" action="">
+<p>What kind of groovy car do you drive? <input type="text" name="car" id="car1" size="20"></p>
+<p>What kind of groovy house do you live in? <input type="text" name="house" id="house1" size="20"></p>
+<p><input type="button" value="Show" onclick="reallyGroovy(document.getElementById('car1').value,document.getElementById('house1').value)"/></p>
+</form>
+
+</body>
+</html>
+

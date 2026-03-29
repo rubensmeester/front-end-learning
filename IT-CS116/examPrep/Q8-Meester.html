@@ -1,0 +1,46 @@
+<!-- 
+ Ruben Meester
+Taking the starting code, add 12 lines of code in total.  Create an HTML file and submit.
+
+Embed within a document ready function: create an anonymous function that on the click of the button does the following:
+
+(1) Create a literal array of the following numbers: 5, -20, 15, and -10.
+(2) Declare all variables needed.
+(3) Within a FOR loop, add the numbers in the array.
+(4) Calculate the average of the numbers using the length of the array. 
+(5) Display in the body paragraph:
+
+Total is:  <sum of array numbers> with an average of <average of the array numbers>. -->
+
+<!DOCTYPE HTML>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="author" content="Ruben Meester">
+<title>Average of 4 Numbers</title>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.7.1/jquery.min.js"></script>
+<script>
+
+// insert code here
+$(document).ready(function(){
+    $("#avgBtn").click(function(){
+        var numbers = [5, -20, 15, -10];
+        var sum = 0;
+        var avg = 0;
+        for(var i=0; i < numbers.length; i++){
+            sum += numbers[i];
+        }
+        avg = sum / numbers.length;
+        $("#avgAll").html("Total is: " + sum + " with an average of " + avg);
+    });
+});
+
+</script>
+</head><body>
+<input type="button" value="Get Avg" id="avgBtn"><br/>
+<h1>Average of the Numbers:</h1>
+<p id="avgAll"></p>
+</body>
+</html>
+
+/^[A-Z]{3}-[a-z]{2}-[0-9]{4}$/

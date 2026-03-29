@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICE_9_part_1</title>
+    <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
+<script>
+    function family( ) {
+        const myFamily = ["Ruben", "Simon", "Bianca", "Gjjs", "Norah", "Lotus", "Kiki"];
+
+     
+         let output = ""; //empty string that will store the text shown inside the h3 element
+
+        for (let i = 0; i < myFamily.length; i++) {
+
+            if (i === myFamily.length - 1) {
+                output += myFamily[i] ; // when the loop reaches the last item in the array,
+                                        // it prints the string without adding a comma
+            } else {
+                output +=  myFamily[i] + ", " ; // displays each name followed by a comma and space
+            }
+        }
+        document.getElementById("h2text").innerHTML = "My family";
+        document.getElementById("ptextList").innerHTML = output;
+
+        let output2 = ""; 
+
+        for (let i = myFamily.length - 1; i >= 0; i--) { // starts from the last index and decrements
+
+            if (i === 0) { 
+             output2 += myFamily[i]; 
+                                
+         } else {
+        output2 += myFamily[i] + ", "; 
+
+         }
+        }
+        document.getElementById("h2textBack").innerHTML = "My family backwards";
+        document.getElementById("ptextListBack").innerHTML = output2;
+
+    let familySort = myFamily.sort(); // creates a sorted copy of the array
+
+    let sortedOutput = ""; 
+
+    for (let i = 0; i < familySort.length; i++) {
+        if (i === familySort.length - 1) {
+         sortedOutput += familySort[i]; 
+        } else {
+         sortedOutput += familySort[i] + ", "; 
+        }
+    }
+
+    document.getElementById("h2textSort").innerHTML = "My family sorted alphabetically";
+    document.getElementById("ptextListSort").innerHTML = sortedOutput;
+
+    }
+
+</script>
+</head>
+<body>
+<h2>Press this button to meet my family</h2>
+    <p id="pText"> <input type="button" type="button" value="show" onclick="family()"></p>
+
+    <h2 id="h2text"></h2>
+    <p id="ptextList"></p>
+
+    <h2 id="h2textBack"></h2>
+    <p id="ptextListBack"></p>
+
+    <h2 id="h2textSort"></h2>
+    <p id="ptextListSort"></p>
+
+
+    
+
+</body>
+</html>

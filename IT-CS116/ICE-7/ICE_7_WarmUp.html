@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICE_7_WarmUp</title>
+    <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
+<script>
+    function fullName( ) {
+        var name1 = document.getElementById('firstName').value;
+        var name2 = document.getElementById('lastName').value;
+
+        document.write(name1 + " " + name2 + " is a really cool person!");
+    }
+
+</script>
+</head>
+<body>
+    <form method="GET" action="">
+        <p>Enter your first name <input type="text" id="firstName" size="20" ></p>
+        <p> Enter your last name <input type="text" id="lastName" size="20"></p>
+    
+        <p id="pText"> <input type="button" type="button" value="show" onclick="fullName()"></p>
+    </form>
+</body>
+</html>

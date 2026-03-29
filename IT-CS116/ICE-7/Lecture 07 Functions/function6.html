@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="author" content="Rex Winkus">
+<title>Function 6</title>
+<script>
+var myCar = "Nissan Rogue"; // This var myCar is global
+var myPaycheck = 2000;      // This var myPaycheck is global
+
+function newCar() {
+	var myCar = "Ferrari"; // This var  myCar is local
+	var myPaycheck = 4000; // This var  myCar is local
+	window.alert("You need $" + myPaycheck + " to get a " + myCar);
+}
+
+function showBoth() {
+	newCar();
+	window.alert("You make $" + myPaycheck + " and have a " + myCar);
+}
+</script>
+</head>
+<body onLoad="showBoth()">
+
+</body>
+</html>
+

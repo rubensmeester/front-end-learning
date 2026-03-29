@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICE_9_part_3</title>
+    <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
+<script>
+    const anArray = [1,3,5,7,9];
+    const anotherArray = [2,4,6,8,10];
+
+    function family( ) {
+
+
+        const array3 = anArray.concat(anotherArray);
+
+
+     document.getElementById("arr3").innerHTML = array3;
+
+var arr1Comma = anArray.join();
+document.getElementById("arrComma").innerHTML = arr1Comma;
+
+var sliceArr = anotherArray.slice(2,4);
+document.getElementById("arrSlice").innerHTML = sliceArr;
+
+ 
+
+}
+
+</script>
+</head>
+<body>
+<h2>Press this button to meet my family</h2>
+<p id="pText"> <input  type="button" value="show" onclick="family()"></p>
+
+<h2 id="arr3"></h2>
+<h2 id="arrComma"></h2>
+<h2 id="arrSlice"></h2>
+
+
+
+
+
+
+
+
+
+</body>
+</html>

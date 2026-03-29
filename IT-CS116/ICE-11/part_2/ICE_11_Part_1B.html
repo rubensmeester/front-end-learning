@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="author" content="Ruben Meester">
+<title>ICE_11_Part_1B</title>
+<script src="ICE_11_Num2.js"></script>
+</head>
+
+<body>
+
+
+    <h2>Currency Converter</h2>
+    <div style="display: flex; align-items: center; gap: 10px;">
+        <label>Type the starting amount (in US dollars) here:</label>
+        <input type="text" id="usdAmount">
+    </div>
+
+    
+    <label>What would you like to convert to (check all that you want)?</label><br>
+    
+    <input type="checkbox" id="usd"> US Dollars<br>
+    <input type="checkbox" id="rubles"> Rubles<br>
+    <input type="checkbox" id="francs"> Francs<br>
+    <input type="checkbox" id="yen"> Yen<br><br>
+    
+    <button type="button" onclick="convertMultiple()">Convert</button>
+
+    <p id="result"></p>
+</body>
+</html>
+

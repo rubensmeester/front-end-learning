@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICE_9_part_5</title>
+    <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
+<script>
+    const anArray = ["Tango", "Echo", "Zebra", "Alpha", "Whiskey", "Charlie", "France", "Hotel", "Delta", "Bravo"];
+    function family( ) {
+
+        
+        document.getElementById("arr1").innerHTML = anArray;
+
+        let arrSort = anArray.sort();
+
+        document.getElementById("arr2").innerHTML = arrSort;
+
+        
+    }
+
+</script>
+</head>
+<body>
+<h2>Press this button to meet my family</h2>
+<p id="pText"> <input type="button" type="button" value="show" onclick="family()"></p>
+
+<h2 id="arr1"></h2>
+<h2 id="arr2"></h2>
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

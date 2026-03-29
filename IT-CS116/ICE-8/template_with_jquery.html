@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="author" content="Ruben Meester">
+<title>Template ICE08</title>
+<script src="http://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
+
+<style>
+    div{
+        width: 100%;
+        height: 50vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+</style>
+</head>
+<body>
+<script>
+function myFunction() {
+    var message = "";
+    var age = prompt("Please enter your age:");
+
+    if (age == "" || isNaN( Number(age) )) {
+
+        alert("Please enter a valid age.");
+       age = undefined;
+    return myFunction();
+
+    }
+
+    if(age > 18){
+        message = "You are older than 18";
+    } else if(age < 18){
+      message =  "You are less than 18 years old";
+    } else{
+    message =  "You are exactly 18 years old";
+    }
+
+    document.getElementById("ageMessage").innerHTML = message;
+
+}
+</script>
+<div>
+    
+    <h1>Magic age guessing game</h1>
+    
+    <p>This website will magically guess your age, with magic</p>
+    <button onclick="myFunction()">Click Me</button>
+    <h2 id="ageMessage"></h2>
+</div>
+</body>
+</html>
+

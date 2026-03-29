@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICE_9_part_2</title>
+    <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
+<script>
+    function family( ) {
+        const myFamily = new Array();
+
+        myFamily[0] = "Ruben";
+        myFamily[1] = "Simon";
+        myFamily[2] = "Bianca";
+        myFamily[3] = "Gjjs";
+        myFamily[4] = "Norah";
+        myFamily[5] = "Lotus";
+        myFamily[6] = "Kiki";
+
+     
+        let output = ""; //empty string that will store the text shown inside the h3 element
+        
+for (let i = 0; i < myFamily.length; i++) {
+
+    if (i === myFamily.length - 1) {
+        output += myFamily[i] ; // when the loop reaches the last item in the array,
+                                // it prints the string without adding a comma
+    } else {
+        output +=  myFamily[i] + ", " ; // displays each name followed by a comma and space
+    }
+}
+document.getElementById("h2text").innerHTML = "My family";
+document.getElementById("ptextList").innerHTML = output;
+
+output = "";
+myFamily[7] = "Jim";
+myFamily[8] = "John";
+myFamily[9] = "James";
+myFamily[10] = "Jerry";
+myFamily[11] = "Jeremy";
+
+for (let i = 0; i < myFamily.length; i++) {
+
+if (i === myFamily.length - 1) {
+    output += myFamily[i] ; 
+                            
+} else {
+    output +=  myFamily[i] + ", " ; 
+}
+}
+document.getElementById("h2textNew").innerHTML = "My NEW family";
+document.getElementById("ptextListNew").innerHTML = output;
+
+}
+
+</script>
+</head>
+<body>
+<h2>Press this button to meet my family</h2>
+<p id="pText"> <input type="button" type="button" value="show" onclick="family()"></p>
+
+<h2 id="h2text"></h2>
+<p id="ptextList"></p>
+
+<h2 id="h2textNew"></h2>
+<p id="ptextListNew"></p>
+
+
+
+
+
+</body>
+</html>

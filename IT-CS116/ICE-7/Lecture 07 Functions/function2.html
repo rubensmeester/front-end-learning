@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+<meta charset="utf-8">
+<meta name="author" content="Rex Winkus">
+<title>Function 2</title>
+<script>
+
+// 1. This functions has a return
+function getGroovyText() {
+	var groovy1 = "JavaScript is ";
+	var groovy2 = "groovy!";
+	var groovyText = groovy1 + groovy2;
+	return groovyText;
+}
+
+// 2. The return is pushed into a variable
+var displayText = getGroovyText();
+
+// 3. The variable is displayed
+function putGroovyText() {
+	document.write(displayText);
+}
+
+</script>
+</head>
+<body onLoad="putGroovyText()">
+
+</body>
+</html>
+

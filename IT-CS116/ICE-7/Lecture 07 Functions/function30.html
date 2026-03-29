@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="author" content="Rex Winkus">
+<title>Function 3</title>
+<script>
+
+function promptUser() {
+	var x = prompt("What kind of groovy car do you drive?");
+	var y = prompt("What kind of groovy house do you live in?");
+	reallyGroovy(x, y);
+}
+
+function reallyGroovy(groovyCar, groovyHouse) {
+	document.write("My groovy ride is a " + groovyCar + ".<br>");
+	document.write("My groovy abode is a " + groovyHouse + ".");
+}
+</script>
+</head>
+<body>
+
+<h1>Function 30: Calling Function in a Function</h1>
+<input type="button" value="Show" onclick="promptUser()"/></p>
+
+</body>
+</html>
+

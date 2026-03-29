@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="author" content="Ruben Meester">
+<title>ICE_11_Part_3</title>
+<script src="ICE_11_JS.js"></script>
+</head>
+
+<body>
+
+
+    <h2>USD Currency Converter</h2>
+
+    <label>Enter amount in US Dollars:</label>
+    <input type="text" id="usdAmount" >
+
+    <div class="options">
+    <input type="radio" id="rubles" name="currency" value="rubles"> Russian Rubles<br>
+    <input type="radio" id="euro" name="currency" value="euro"> Euros<br>
+    <input type="radio" id="yen" name="currency" value="yen"> Japanese Yen <br>
+    </div>
+
+    <button onclick="convertCurrency()">Convert</button>
+
+    <p id="result"></p>
+
+</body>
+</html>
+

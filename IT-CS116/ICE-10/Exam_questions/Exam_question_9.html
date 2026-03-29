@@ -1,0 +1,43 @@
+
+<!doctype html> 
+<html lang="en"> 
+<head> 
+<meta charset="utf-8">
+<meta name="author" content="Ruben Meester">
+<title>jQuery02 Example File</title>
+<script src="http://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
+<script>
+function checkNum(){
+
+var input = document.getElementById("theInput").value;
+
+if(isNaN(input)){
+    alert("Please enter a valid number");
+    input.value = "";
+    return;
+}else{
+    var num = Number(input);
+    var num2 = num + 4;
+    var message = "Num1: " + num + " Num2: "  + num2;
+    document.getElementById("msgHere").innerHTML = message;
+}
+
+    }
+
+</script>
+</head>
+<!-- Add code so that when the user fills in the textbox with a number and then clicks on 
+the button the program will display that number AND four more than that number.  
+The numbers should be displayed in the form paragraph, and it should be visibly clear that 
+there are two, separate numbers.  For example, if the user typed in 13, then you 
+might see 13  17 appear on the page. 
+ If they typed in something that is not a number then you should display an error message.   -->
+<body>
+    <h2>Please enter a number</h2>
+<form>
+  <input type="text" id="theInput">
+  <input type="button" value="Click here" id="theButton" onclick="checkNum()" >
+  <p id="msgHere"></p>
+</form>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="author" content="Ruben Meester">
+<title>ICE_11_Part_1</title>
+<script src="ICE_11_JS.js"></script>
+</head>
+
+<body>
+
+
+<form>
+    <h2>Enter the Temperature:</h2>  
+    <input type="text" id="tempText">
+    <br>
+    <label><input type="radio" name="tempType" id="tempF"> Fahrenheit</label>
+    <br>  
+    <label><input type="radio" name="tempType" id="tempC"> Celsius</label>
+    <br>
+    <input type="button" value="Convert" id="convertBtn" onclick="convertTemp()">
+    <br>
+    <p id="resultText"></p>
+</form>
+</body>
+</html>
+

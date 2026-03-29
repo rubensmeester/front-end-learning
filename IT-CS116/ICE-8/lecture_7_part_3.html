@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="author" content="Ruben Meester">
+<title>Example 01: Grade Checker</title>
+<script src="http://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
+<script>
+// We're going to use a mix of jQuery and JavaScript for this bad boy :-)
+$(document).ready( function() {
+	$("#determineGrade").click( function() {
+	    var grade = $("#grade").val(); // This gets the value entered in the 'age' input element
+	    
+	    if (grade > 100 || grade < 0 || isNaN( Number(grade) )) // This checks to see if text field is empty or doesn't contain a legitimate number
+		{                                    
+	        alert("Please enter a valid grade that is less than 100 and more than 0");
+			$("#grade").val(""); 
+	        return; 
+	    }
+	    
+		grade = Number(grade); // The Number() function converts the object argument to a number that represents the object's value.
+	    
+	    if (grade >= 90)  
+		{
+	        $("#output").html( "Your grade was an: A" );
+		} else if (grade < 90 && grade >= 80) 
+			{
+				$("#output").html( "Your grade was a: B" );
+	        } else if (grade < 80 && grade >= 70) 
+			{
+				$("#output").html( "Your grade was a: C" );
+	        }
+	        else if (grade < 70 && grade >= 60) 
+			{
+				$("#output").html( "Your grade was a: D" );
+	        }
+	        else if(grade < 60 ) {
+				$("#output").html( "Your grade was an: F :(" );
+
+			}
+			
+		
+	
+		
+	}); 
+});
+</script>
+</head>
+
+<body>
+<h2>Lecture 7 Part 3: Grade Checker</h2>
+
+<form action="">
+
+Please enter your grade out of 100: <input type="text" id="grade">
+
+<br><br>
+
+<input type="button" value="Now click this groovy button!" id="determineGrade">
+
+<br><br>
+
+<h3 id="output"></h3>
+
+</form>
+
+</body>
+</html>
+

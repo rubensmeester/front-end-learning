@@ -1,0 +1,147 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Lecture 05 ICE</title>
+<style type="text/css">
+<!--
+body {
+	font: 100%/1.4 Verdana, Arial, Helvetica, sans-serif;
+	background-color: #42413C;
+	margin: 0;
+	padding: 0;
+	color: #000;
+}
+
+ul, ol, dl { 
+	padding: 10px;
+	margin: 30px;
+}
+
+li {
+	margin-bottom:10px;
+}
+
+h1, h2, h3, h4, h5, h6, p {
+	margin-top: 0;	 
+	padding-right: 15px;
+	padding-left: 15px; 
+}
+a img { 
+	border: none;
+}
+
+a:link {
+	color: #42413C;
+	text-decoration: underline; 
+}
+a:visited {
+	color: #6E6C64;
+	text-decoration: underline;
+}
+a:hover, a:active, a:focus { 
+	text-decoration: none;
+}
+
+.container {
+	width: 960px;
+	background-color: #FFF;
+	margin: 0 auto; 
+}
+
+.header {
+	background-color:#576F88;
+}
+
+.content {
+
+	padding: 10px 0;
+}
+
+.footer {
+	padding: 10px 0;
+	background-color: #576F88;
+}
+
+.fltrt {  
+	float: right;
+	margin-left: 8px;
+}
+.fltlft { 
+	float: left;
+	margin-right: 8px;
+}
+.clearfloat { 
+	clear:both;
+	height:0;
+	font-size: 1px;
+	line-height: 0px;
+}
+.gray_light {
+	color: #CCC;
+}
+.instructions {
+	font-size: 10pt;
+	color: #576F88;
+}
+p {
+	font-family: "Trebuchet MS", Arial, Helvetica, sans-serif;
+	line-height: normal;
+}
+.container .content h3 {
+	background-color: #D4D4D4;
+	width: 98%;
+	padding: 5px;
+	margin: 5px;
+}
+
+.gray_date {	color: #6DAEB4;
+	font-size: 80%;
+}
+
+.blue_dark {
+	color: #036;
+}
+
+.codegray {	color: #333;
+	font-family: "Courier New", Courier, monospace;
+	font-size: 18px;
+	font-weight: bold;
+}
+
+.redrum {
+	color: #BF3431;
+}
+-->
+</style></head>
+
+<body>
+
+<div class="container">
+  <div class="header"><!-- end .header -->
+    <h1 class="gray_light"><img src="../images/onebit_09.png" alt="ICE LECTURE" width="48" height="48" align="absmiddle"> Lecture 05 ICE <span class="gray_date">Wednesday, January 22</span></h1>
+  </div>
+  <div class="content">
+    <p class="instructions"><strong>Note</strong>:  Please keep the programs that you create today, in case you have a question about your grades for the ICEs at the end of the quarter. When you're working with a partner, each person should save their own, individual copy.</p>
+    <h3> <img src="../images/onebit1.png" alt="ICE" width="32" height="32" align="absmiddle"> Part 1: Add jQuery Selector and Filter to the Rows of a Table</h3>
+    <p>Using the <span class="codegray">ice_05_01.html</span> file available from the web page, add a single line of <strong>jQuery</strong> that will highlight table rows <strong>2</strong>, <strong>4</strong>, <strong>6</strong>, <strong>8</strong>, and <strong>10</strong>. Look at the comments in the code to get an idea how to accomplish this.</p>
+    <p><span class="blue_dark"><strong><img src="../images/onebit4.png" alt="Hint" width="32" height="32" align="absmiddle">HINT:</strong> You might want to take a look at the <strong>selector04.html</strong> code to get an idea how to accomplish this. Remember, a lot of getting this stuff to do what you want them to do is taking a piece here and a piece there and putting them together, as well as a bit of repeated trial-and-error.</span></p>
+    <p>When you're finished, your completed table should look like this:</p>
+    <p><img src="table01.jpg" alt="Part 1 Table" width="500" height="472" border="1"></p>
+    <h3><img src="../images/onebit1.png" alt="ICE" width="32" height="32" align="absmiddle"> Part 2: Add a Second Selector and Filter to the Rows of a Table</h3>
+    <p>Make a copy of your completed <span class="codegray">ice_05_01.html</span> file and rename it <span class="codegray">ice_05_02.html</span>.</p>
+    <p>Add a second highlight style that has a different background color than the first (you might want to do a Google search for &quot;<span class="blue_dark">HTML Colors</span>&quot; or &quot;<span class="blue_dark">Web Safe Colors</span>&quot; to get an idea for the color code).</p>
+    <p>Add a second line of jQuery to highlight table rows <strong>1</strong>, <strong>3</strong>, <strong>5</strong>, <strong>7</strong>, and <strong>9</strong> using this second color.</p>
+    <p>When you're finished, your completed table might look something like this:</p>
+    <p><img src="table02.jpg" alt="Part 2 Table" width="499" height="469" border="1"></p>
+    <h3><img src="../images/onebit1.png" alt="ICE" width="32" height="32" align="absmiddle"> Part 3: Add a jQuery Element to Collapse Every Other Row</h3>
+    <p>Make a copy of your completed <span class="codegray">ice_05_02.html</span> file and rename it <span class="codegray">ice_05_03.html</span>.</p>
+    <p> Add a <strong>Toggle</strong> link to the &lt;body&gt; and add a jQuery function that will Toggle  table rows <strong>2</strong>, <strong>4</strong>, <strong>6</strong>, <strong>8</strong>, <strong>10</strong> open and closed.</p>
+    <p class="blue_dark"><strong><img src="../images/onebit4.png" alt="Hint" width="32" height="32" align="absmiddle">HINT:</strong> You might want to take a look at the <strong>jquery08.html</strong> code to get an idea how to accomplish this.</p>
+    <p>When you're finished, your completed table might look something like this:</p>
+    <p><img src="table3a.jpg" alt="Table 3 Open" width="377" height="487" border="1"> <img src="table3b.jpg" alt="Table 3 Closed" width="378" height="488" border="1"></p>
+  </div>
+  <div class="footer"><!-- end .footer --></div>
+  <!-- end .container --></div>
+</body>
+</html>

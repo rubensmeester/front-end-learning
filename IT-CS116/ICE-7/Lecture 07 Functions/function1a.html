@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+<meta charset="utf-8">
+<meta name="author" content="Rex Winkus">
+<title>Function 1a</title>
+<script>
+// A BAD EXAMPLE:
+// This does NOT work because JavaScript expects the function 
+// to be called and then the arguments passed in that call
+
+var groovyCar = "Pinto";
+var groovyHouse = "Igloo";
+
+function reallyGroovy(groovyCar, groovyHouse) {
+	
+	document.write("My groovy ride is a " + groovyCar + ".<br>");
+	document.write("My groovy abode is an " + groovyHouse + ".");
+}
+</script>
+</head>
+<body onLoad="reallyGroovy()">
+
+</body>
+</html>
+
